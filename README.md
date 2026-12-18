@@ -28,8 +28,8 @@ Jupyter notebooks in this repository. Each one opens in Google Colab (badge at t
 | Project | What it does | Data |
 |---|---|---|
 | [Statistical analysis of LNCaP prostate cancer cell migration](Statistical_Analysis_of_Prostate_Cancer_Cell_Migration_%28LNCaP%29.ipynb) | One-way ANOVA and Tukey HSD on the effect of meclofenamic acid doses (60 µM, 80 µM) on cell migration, with a box plot | Real lab measurements |
-| [Central Dogma Simulator](Central_Dogma_Simulator.ipynb) | Fetches human *TP53* (NM_000546) from NCBI, then transcribes it and translates it from the start codon to the first stop codon | Real NCBI data |
-| [Sanger sequencing pipeline](Bioinformatics_Pipeline_Analysis.ipynb) | Reads `.ab1` trace files, trims the ends, filters by length and reports a summary table | Your own `.ab1` files (not included) |
+| [Central Dogma Simulator](Central_Dogma_Simulator.ipynb) | Fetches human *TP53* (NM_000546) from NCBI, then transcribes it and translates it from the annotated start codon (CDS) to the first stop codon, cross-checked against NCBI's protein | Real NCBI data |
+| [Sanger sequencing pipeline](Bioinformatics_Pipeline_Analysis.ipynb) | Reads `.ab1` trace files, trims low-quality ends using Phred scores (sliding window), filters by length and mean quality, and reports a pass/fail summary table | Your own `.ab1` files (not included) |
 | [Clinical Mutation Hunter](Clinical_Mutation_Hunter.ipynb) | Compares a reference sequence with a mutated copy and reports the exact position of a point mutation | Real *TP53* reference + **artificial** mutation |
 | [Proteomics data visualization](Proteomics_Data_Visualization.ipynb) | Volcano plot, clustermap and pathway bar chart | **Simulated** demo data |
 
