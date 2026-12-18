@@ -27,11 +27,13 @@ Jupyter notebooks in this repository. Each one opens in Google Colab (badge at t
 
 | Project | What it does | Data |
 |---|---|---|
-| [Statistical analysis of LNCaP prostate cancer cell migration](Statistical_Analysis_of_Prostate_Cancer_Cell_Migration_%28LNCaP%29.ipynb) | One-way ANOVA and Tukey HSD on the effect of meclofenamic acid doses (60 µM, 80 µM) on cell migration, with a box plot | Real lab measurements |
+| [LNCaP cell migration: reported results and statistics workflow](Statistical_Analysis_of_Prostate_Cancer_Cell_Migration_%28LNCaP%29.ipynb) | Summarises the migration rates reported for meclofenamic acid (60 µM, 80 µM) in Kanli & Yanar (2022) and shows the paper's one-way ANOVA + Tukey HSD workflow in Python | Published group means (cited) + **simulated** replicates |
 | [Central Dogma Simulator](Central_Dogma_Simulator.ipynb) | Fetches human *TP53* (NM_000546) from NCBI, then transcribes it and translates it from the annotated start codon (CDS) to the first stop codon, cross-checked against NCBI's protein | Real NCBI data |
 | [Sanger sequencing pipeline](Bioinformatics_Pipeline_Analysis.ipynb) | Reads `.ab1` trace files, trims low-quality ends using Phred scores (sliding window), filters by length and mean quality, and reports a pass/fail summary table | Your own `.ab1` files (not included) |
 | [Clinical Mutation Hunter](Clinical_Mutation_Hunter.ipynb) | Compares a reference sequence with a mutated copy and reports the exact position of a point mutation | Real *TP53* reference + **artificial** mutation |
 | [Proteomics data visualization](Proteomics_Data_Visualization.ipynb) | Volcano plot, clustermap and pathway bar chart | **Simulated** demo data |
+
+**Data source (LNCaP notebook):** Kanli A, Yanar S. The effect of meclofenamic acid on the invasion and migration of LNCaP prostate carcinoma cells. *Acta Medica Nicomedia*. 2022;5(3). [doi:10.53446/actamednicomedia.1166837](https://doi.org/10.53446/actamednicomedia.1166837) (CC BY-NC 4.0). The notebook is an independent, educational re-use of the numbers reported in the paper; it is not the authors' analysis.
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/aytenharman-202b41290/) 
